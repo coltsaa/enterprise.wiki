@@ -47,3 +47,83 @@ we divided users into 3 types, and the system administrator has the highest auth
 ------
 ## 3 Naming standards and definitions
 
+------
+## 4 Business analysis
+
+### 4.1 Business and entity
+
+### 4.2 Main business flow chart
+
+------
+## 5 Functional requirement
+
+### 5.1 System use case
+
+### 5.2 An overview of the function
+
+#### 5.2.1 Function total table
+
+#### 5.2.2 User state corresponding table
+
+### 5.3 Detailed description of functional properties
+
+#### 5.3.1 Function
+
+##### 5.3.1.1 Functional description
+
+##### 5.3.1.2 Users
+
+##### 5.3.1.3 Precondition
+
+##### 5.3.1.4 Business process
+
+##### 5.3.1.5 Process description
+
+##### 5.3.1.6 User GUI sketch and element description
+
+##### 5.3.1.7 Business rules
+
+##### 5.3.1.8 Interface description
+
+##### 5.3.1.9 Other needs
+
+#### 5.3.2 Other functions
+
+------
+## 6 Non functional requirements
+
+### 6.1 Customer service demand
+
+### 6.2 Other related modules
+
+### 6.3 Business data analysis requirements
+
+### 6.4 Security needs and impacts
+
+------
+## 7 OS environment regulations
+
+### 7.1 Hardware platform
+
+It requires Windows10.
+
+### 7.2 Software environment
+
+JDK should be installed, includes some other libs.
+
+------
+## 8 Risk analysis
+
+### 8.1 The main risks faced by the system
+
+### 8.2 Risk handling strategy
+
+------
+## 9 Product operation
+
+### 9.1 Operation analysis
+
+### 9.2 Operating mechanism
+
+------
+## 10 Appendix list

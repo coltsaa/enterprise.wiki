@@ -12,4 +12,12 @@ The market is in urgent need of a set of solutions to deal with objective factor
 
 ### 1.2 Target of the system
 
+The innovative laboratory aim at:
 
+1) *create or add an interactive virtual space*
+
+2) *issue the topic of project*
+
+3) *sharing information*
+
+4) *launch real-time communication or online discussion*
